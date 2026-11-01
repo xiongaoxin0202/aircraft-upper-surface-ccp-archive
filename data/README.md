@@ -22,8 +22,11 @@ the §5.7-A1 normal-flip result (47.96 %).
 | File | Aircraft | Voxel grid | Points | Notes |
 |---|---|---|---|---|
 | `A340.pcd` | A340 wide-body airliner | model scale (see paper) | — | Public/open model; see original source |
-| `B757.ply` | B757 narrow-body airliner | original density | 175,687 | Public/open model |
-| `Li-2.ply` | Li-2 twin-engine transport | 0.1 m (same grid as the experiments) | 194,654 | Downsampled release of the original model (3.85 M pts); full-resolution model available from the authors |
+| `B757.ply` | B757 narrow-body airliner | original density | 175,687 | Public/open model; distributed as a release asset |
+
+To keep the Git tree small, `B757.ply` and the two auxiliary `zong.ply` clouds are attached to the
+repository's `r1` release. Restore them with `python tools/fetch_release_assets.py`; the script
+verifies size and SHA-256 (see `release_assets.json`).
 
 **Important**: the point-cloud models are provided at varying physical scales; the pipeline scales
 the standoff and safety parameters by each model's bounding-box length (Section 5.8 of the paper),
@@ -31,7 +34,7 @@ so only the *relative* geometry matters for reproduction.
 
 ## Additional segmentation outputs
 
-`A340_segmented/` (1–10.pcd) and `B757_segmented/` (1–11.pcd) contain the region-level
+`A340_segmented/` (1–10.pcd) and `B757_segmented/` (1–9.pcd) contain the region-level
 segmentation partitions of the A340 and B757 models (ACNS output). They are provided as auxiliary
 data for users who wish to inspect or re-use the per-region segmentation of the generalisation
 models; the coverage experiments of the paper (Section 5.8) operate directly on the whole models
