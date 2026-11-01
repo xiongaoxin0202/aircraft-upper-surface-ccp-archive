@@ -25,18 +25,11 @@
       "description": "Auxiliary combined segmented cloud for the B757 model"
     },
     {
-      "path": "manuscript/Manuscript-Clean Revised R1.pdf",
-      "name": "Manuscript-Clean_Revised_R1.pdf",
-      "size": 5992995,
-      "sha256": "4cf16a08345dbc640b4a219f459fcd5dec5e3ef24b5f62c0b96f9016c21cc3e8",
-      "description": "Clean revised manuscript R1 (40 pages)"
-    },
-    {
       "path": "supplementary/ROB-2026-0584_Supplementary_S1_Revision_Experiments.zip",
       "name": "ROB-2026-0584_Supplementary_S1_Revision_Experiments.zip",
       "size": 12281771,
       "sha256": "79eea45f49a71bf5a2e9721d1861f123a0aaa1386af203288351ea238ec12de5",
-      "description": "Supplementary S1 — revision experiments archive"
+      "description": "Revision experiment archive"
     }
   ]
 }

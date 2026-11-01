@@ -1,7 +1,0 @@
-Metric,Method A (SCP+MMAS),Method B (MCTS),Method C (ASSCPP),Method D (Bircher et al.),Method E (Proposed)
-Viewpoints,123 ± 0,141.2 ± 7.4,246 ± 0,29 ± 0,29 ± 0
-Path length (m),393.45 ± 8.46,519.65 ± 38.70,577.59 ± 0,182.75 ± 0,202.30 ± 0
-Turning angle (°),4076.30 ± 151.50,7965 ± 607,5693.30 ± 0,1221.90 ± 0,1140.90 ± 0
-VP-set coverage (%),95.10 ± 0,95.28 ± 0.30,94.39 ± 0,95.36 ± 0,95.75 ± 0
-Path coverage (%),97.86,99.31 ± 0.81,97.30,97.21,99.00
-Planning time (s),75.47 (full protocol),143.82 ± 2.33,0.36 ± 0,15.80 ± 0.38,21.10 ± 3.50
